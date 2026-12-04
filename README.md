@@ -10,9 +10,9 @@ This template serves as the base data science project structure for any new star
 3. Edit `pyproject.toml`:
    - `name` (hyphens are fine, for example `gb-demand-forecast`) and `description`
 4. Update imports: replace `ds_project_template` with `<new_name>` in `tests/` and any code.
-5. Update this README's title and description.
+5. Update the README file, updating the title and description, and delete this checklist section
 6. Run `uv sync`, then `make test` and `make lint`. Both must pass before you go further.
-7. Run `pre-commit install` (hooks are local to each clone, so this is needed every time).
+7. Run `uv run pre-commit install` (hooks are local to each clone, so this is needed every time).
 8. Copy `.env.example` to `.env` and fill in real values. Never commit `.env`.
 9. Check nothing was missed: `grep -ri "ds_project_template\|ds-project-template" .` should return nothing
    (ignore `.git` and `.venv`).
@@ -49,7 +49,9 @@ pyproject.toml
 
 uv.lock
 - The lockfile, which pins every dependency and its dependencies to exact versions
-.python-version. Pins which Python version uv uses.
+
+.python-version
+- Pins which Python version uv uses.
 
 .gitignore
 - Files Git must never track: .env, .venv, data/ and results/ contents, __pycache__, and so on.
