@@ -1,3 +1,5 @@
+.PHONY: test lint format
+
 test:
 	uv run pytest -q
 

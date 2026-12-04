@@ -1,7 +1,7 @@
 [project]
 name = "ds-project-template"
 version = "0.1.0"
-description = "Blank Data Science Project Template to Resuse"
+description = "Blank Data Science Project Template to Reuse"
 readme = "README.md"
 authors = [
     { name = "Ethan Young", email = "78024243+EthanJY-CS@users.noreply.github.com" }
@@ -12,16 +12,13 @@ dependencies = [
     "pandas>=3.1.2",
 ]
 
-[project.scripts]
-ds-project-template = "ds_project_template:main"
-
 [build-system]
 requires = ["uv_build>=0.13.8,<0.14.0"]
 build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
-    "jupyter>=1.1.1",
+    "ipykernel>=7.4.0",
     "pre-commit>=4.7.0",
     "pytest>=9.2.0",
     "ruff>=0.17.6",
